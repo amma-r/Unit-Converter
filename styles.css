@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 0;
+    min-width: 500px;
+    text-align: center;
+}
+
+#hero
+{
+    background-color:#6943FF;
+    margin: 0;
+    padding: 35px 0px;
+    color: white;
+    text-align: center;
+}
+#hero h1
+{
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+
+
+button{
+    display: block;
+    color: #3D3D3D;
+    font-size: 18px;
+    height: 42px;
+    width: 120px;
+    border-radius: 5px;
+    border:none;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+input
+{
+    margin-top: 30px;
+    width: 120px;
+    height: 84px;
+    color: white;
+    text-align: center;
+    font-size: 58px;
+    font-weight: bolder;
+    background-color: transparent;
+    border-color: #c7b3fc;
+    border-width: 2px;
+    border-radius: 5px;
+
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+#info {
+    background-color: #1F2937;
+    padding-top: 13px;
+    margin: auto;
+    min-height: 65vh;   /* full viewport height */
+}
+
+.igrid
+{   margin-top: 23px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 110px;
+    width: 500px;
+    border: none;
+    padding: 10px;
+    text-align: center;
+    background-color: #273549;
+}
+
+.igrid h2
+{   
+    color: #CCC1FF;
+    font-size: 20px;
+    height: 50px;
+    margin-top: 31px; 
+}
+
+.igrid p
+{
+    color: white;
+}
